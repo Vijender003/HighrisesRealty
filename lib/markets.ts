@@ -1,0 +1,158 @@
+import type { Market } from "./types";
+
+export const markets: Market[] = [
+  {
+    slug: "golf-course-road",
+    name: "GOLF COURSE ROAD",
+    short: "GOLF COURSE",
+    blurb:
+      "The original gold standard. Sixteen lanes of intent, gated towers, and India's most consistent premium micro-market.",
+    x: 520,
+    y: 262,
+    labelSide: "r",
+    stats: { projects: 34, bandLow: 4.5, bandHigh: 28, psf: 24800, growth: 58, yield: 2.9 },
+    infra: ["Rapid Metro spine", "Broadway-style retail corridors", "Full social infrastructure in place"],
+    lifestyle: ["DLF Golf & Country Club", "One Horizon Center", "Fine-dining density"],
+    connectivity: [
+      { place: "Cyber Hub", time: "10 MIN" },
+      { place: "IGI Airport", time: "30 MIN" },
+      { place: "NH-48", time: "12 MIN" },
+    ],
+    bestFor: ["LUXURY", "END USE"],
+  },
+  {
+    slug: "golf-course-extension",
+    name: "GOLF COURSE EXTENSION ROAD",
+    short: "GC EXTENSION",
+    blurb:
+      "Where Gurgaon's next decade is being built. Branded residences, deeper plots, and the city's strongest launch pipeline.",
+    x: 545,
+    y: 408,
+    labelSide: "r",
+    stats: { projects: 52, bandLow: 2.2, bandHigh: 12.8, psf: 15800, growth: 64, yield: 3.2 },
+    infra: ["Sector 55-56 Metro link", "Widened 150m sector roads", "New international-school cluster"],
+    lifestyle: ["M3M Parivo retail", "Aravalli-facing green belts", "Members' clubs under development"],
+    connectivity: [
+      { place: "Golf Course Road", time: "8 MIN" },
+      { place: "NH-48", time: "15 MIN" },
+      { place: "IGI Airport", time: "35 MIN" },
+    ],
+    bestFor: ["LUXURY", "INVESTMENT", "FAMILY"],
+  },
+  {
+    slug: "dwarka-expressway",
+    name: "DWARKA EXPRESSWAY",
+    short: "DWARKA EXPWY",
+    blurb:
+      "The corridor that rewrote north Gurgaon. Elevated expressway, metro extension, and the largest land bank of new launches.",
+    x: 215,
+    y: 205,
+    labelSide: "l",
+    stats: { projects: 61, bandLow: 1.6, bandHigh: 9.5, psf: 12400, growth: 71, yield: 3.4 },
+    infra: ["Elevated Dwarka Expressway operational", "Metro extension sanctioned", "Diplomatic enclave adjacency"],
+    lifestyle: ["Upcoming mega-retail", "Golf course at Sector 106 belt", "Riverfront-style greens"],
+    connectivity: [
+      { place: "IGI Airport", time: "20 MIN" },
+      { place: "Cyber City", time: "25 MIN" },
+      { place: "NH-48", time: "10 MIN" },
+    ],
+    bestFor: ["INVESTMENT", "CONNECTIVITY"],
+  },
+  {
+    slug: "spr",
+    name: "SOUTHERN PERIPHERAL ROAD",
+    short: "SPR",
+    blurb:
+      "The value arbitrage between Golf Course Extension and Sohna. New branded townships at GCX-adjacent pricing.",
+    x: 555,
+    y: 635,
+    labelSide: "r",
+    stats: { projects: 38, bandLow: 1.5, bandHigh: 6.8, psf: 10900, growth: 62, yield: 3.5 },
+    infra: ["SPR widening complete", "Direct GCX interchange", "Planned metro spur"],
+    lifestyle: ["Township-scale clubhouses", "Sports arenas", "Retail high streets"],
+    connectivity: [
+      { place: "Golf Course Ext.", time: "8 MIN" },
+      { place: "Sohna Road", time: "10 MIN" },
+      { place: "NH-48", time: "22 MIN" },
+    ],
+    bestFor: ["VALUE", "FAMILY"],
+  },
+  {
+    slug: "sohna-road",
+    name: "SOHNA ROAD",
+    short: "SOHNA ROAD",
+    blurb:
+      "Self-contained, priced sensibly, and increasingly rental-hungry. The workhorse market of south Gurgaon.",
+    x: 618,
+    y: 758,
+    labelSide: "r",
+    stats: { projects: 29, bandLow: 1.1, bandHigh: 4.2, psf: 8200, growth: 48, yield: 3.6 },
+    infra: ["Sector access upgrades", "Medanta-adjacent healthcare", "Widened Sohna elevated corridor"],
+    lifestyle: ["GD Goenka & K.R. Mangalam belt", "Golf Course at Sohna", "Weekend Aravalli trails"],
+    connectivity: [
+      { place: "SPR", time: "10 MIN" },
+      { place: "NH-48", time: "25 MIN" },
+      { place: "IGI Airport", time: "40 MIN" },
+    ],
+    bestFor: ["FIRST-TIME BUYER", "RENTAL"],
+  },
+  {
+    slug: "new-gurgaon",
+    name: "NEW GURGAON",
+    short: "NEW GURGAON",
+    blurb:
+      "Sectors 81–95 along the Dwarka and Pataudi corridors. Volume, affordability curves, and long-horizon upside.",
+    x: 238,
+    y: 540,
+    labelSide: "l",
+    stats: { projects: 47, bandLow: 0.9, bandHigh: 3.5, psf: 8900, growth: 55, yield: 3.3 },
+    infra: ["Western Peripheral link", "Metro extension Phase proposals", "Institutional sectors taking shape"],
+    lifestyle: ["Township retail", "School clusters", "Logistics-led employment"],
+    connectivity: [
+      { place: "NH-48", time: "12 MIN" },
+      { place: "Cyber City", time: "35 MIN" },
+      { place: "IGI Airport", time: "45 MIN" },
+    ],
+    bestFor: ["FIRST-TIME BUYER", "INVESTMENT"],
+  },
+  {
+    slug: "central-gurgaon",
+    name: "CENTRAL GURGAON",
+    short: "CENTRAL",
+    blurb:
+      "Sectors 42–57. Established, low-supply, and permanently liquid. Old Gurgaon money meets new Gurgaon design.",
+    x: 330,
+    y: 382,
+    labelSide: "t",
+    stats: { projects: 22, bandLow: 2.8, bandHigh: 15, psf: 17600, growth: 41, yield: 3.1 },
+    infra: ["Complete social fabric", "Huda City Centre metro", "Redevelopment of old builder floors"],
+    lifestyle: ["Galleria Market", "Sector 43 clubs", "Heritage Transport Museum belt"],
+    connectivity: [
+      { place: "Cyber Hub", time: "12 MIN" },
+      { place: "MG Road", time: "8 MIN" },
+      { place: "IGI Airport", time: "28 MIN" },
+    ],
+    bestFor: ["END USE", "FAMILY"],
+  },
+  {
+    slug: "mg-road",
+    name: "MG ROAD",
+    short: "MG ROAD",
+    blurb:
+      "Gurgaon's first address. Metro on your doorstep, malls below, and a thin, permanent supply of premium floors.",
+    x: 272,
+    y: 462,
+    labelSide: "l",
+    stats: { projects: 12, bandLow: 2.5, bandHigh: 11, psf: 16800, growth: 36, yield: 3.0 },
+    infra: ["Yellow Line metro", "Fully built-out retail", "Hospital density"],
+    lifestyle: ["DLF City Court belt", "Ambience Mall", "Colonial-era bungalow pockets"],
+    connectivity: [
+      { place: "Cyber Hub", time: "15 MIN" },
+      { place: "IFFCO Chowk", time: "4 MIN" },
+      { place: "IGI Airport", time: "25 MIN" },
+    ],
+    bestFor: ["RENTAL", "END USE"],
+  },
+];
+
+export const marketBySlug = (slug: string) => markets.find((m) => m.slug === slug);

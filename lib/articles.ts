@@ -1,0 +1,111 @@
+import type { Article } from "./types";
+
+const U = (id: string, w = 1800) =>
+  `https://images.unsplash.com/${id}?w=${w}&q=80&auto=format&fit=crop`;
+
+export const articles: Article[] = [
+  {
+    slug: "where-gurgaon-is-moving-next",
+    category: "INFRASTRUCTURE",
+    title: "Where Gurgaon Is Moving Next",
+    dek: "Three corridors, one pattern: the city expands where the government builds first and developers follow. Here is where the next decade of appreciation is being drafted.",
+    date: "AUG 2026",
+    read: "9 MIN",
+    image: U("photo-1480714378408-67cf0d13bc1b"),
+    body: [
+      "Gurgaon has never grown evenly. It grows along lines drawn years earlier by agencies that never appear in property brochures — the National Highway Authority, the metro boards, the expressway corporations. Read those drawings carefully and the market's future becomes legible.",
+      "The first line is finished. The Dwarka Expressway elevated corridor did not just connect two cities; it re-rated an entire land bank that spent a decade priced on promise. Launches along Sectors 102–113 now clear at premiums their 2019 equivalents could not have imagined, and absorption data suggests the repricing still has room.",
+      "The second line is under construction: the metro extension threading north Gurgaon to Millennium City Centre and beyond. Every station alignment historically adds a 8–12% premium within a kilometre radius, arriving roughly eighteen months before trains do. The window is open now.",
+      "The third line is the least discussed and possibly the most valuable — the Southern Peripheral Road widening and its interchanges with Golf Course Extension. SPR carries GCX-adjacent urbanism at a 25–30% discount. When travel times compress, that discount compresses with it; our models put the convergence horizon near 2028–29.",
+      "None of this guarantees any individual project. Corridors lift averages; buildings still succeed or fail on their own merits. But if you are asking where Gurgaon is moving next, stop reading launch hoardings and start reading infrastructure filings.",
+    ],
+    quote: "Corridors lift averages. Buildings still have to earn their own outcomes.",
+  },
+  {
+    slug: "gcr-vs-gcx",
+    category: "MARKET",
+    title: "Golf Course Road vs Golf Course Extension",
+    dek: "One corridor is finished, liquid, and priced accordingly. The other is still being written, and offers more upside with more noise. A disciplined comparison for buyers choosing between them.",
+    date: "JUL 2026",
+    read: "11 MIN",
+    image: U("photo-1512453979798-5ea266f8880c"),
+    body: [
+      "Every month a version of the same question reaches our desk: should I buy on Golf Course Road or the Extension? The honest answer begins with what you are actually buying — certainty or trajectory.",
+      "Golf Course Road is the completed argument. Sixteen lanes, operational rapid metro, social infrastructure measured in decades, and resale liquidity that behaves like South Mumbai's: thin, fast, and expensive. Average quotes sit near ₹24,800 per square foot, with trophy product crossing ₹30,000. You pay for the absence of surprises.",
+      "The Extension sells trajectory instead. At ₹15,800 average, with branded launches between ₹18,000–27,000, you are underwriting four-to-six-year construction risk against a corridor whose schools, retail, and last-mile connectivity arrive in phases. The 3-year growth spread — 64% versus 58% — captures exactly that trade.",
+      "Rental math favours neither cleanly. GCR yields 2.9% gross on enormous capital; GCX yields 3.2% on smaller cheques with longer vacancy tails. End-users should weight lifestyle fit; pure investors should weight entry price against delivery visibility.",
+      "Our desk's synthesis: buy the Road when the purchase must be right the day you sign. Buy the Extension when you can afford to be early — and hold through the noise, literal and figurative.",
+    ],
+    quote: "Buy the Road when the purchase must be right the day you sign. Buy the Extension when you can afford to be early.",
+  },
+  {
+    slug: "is-dwarka-expressway-still-undervalued",
+    category: "INVESTMENT",
+    title: "Is Dwarka Expressway Still Undervalued?",
+    dek: "The corridor has already delivered a 71% three-year run. We stress-test whether the remaining thesis justifies new capital — or whether the easy money left in 2025.",
+    date: "JUL 2026",
+    read: "8 MIN",
+    image: U("photo-1479839672679-a46483c0e7c8"),
+    body: [
+      "Undervalued is a word that gets attached to corridors the way 'exclusive' gets attached to towers — automatically and usually wrongly. So let us argue it properly for Dwarka Expressway.",
+      "The bull case is comparative. Equivalent-grade product prices 30–45% below Golf Course Road, sits twenty minutes closer to IGI than most southern sectors, and now owns an operational expressway plus funded metro. Delhi's diplomatic enclave expansion adds a tenant class no other Gurgaon corridor can claim.",
+      "The bear case is arithmetic. A 71% three-year move already banked much of the infrastructure delta. Inventory is genuinely large — 61 active projects — which caps scarcity pricing. And the sector's social infrastructure still trails its residential stock by two to three years, a gap residents feel daily.",
+      "Synthesis: the corridor as a whole is fairly valued. Within it, selection matters more than direction. Pre-RERA legacy stock and oversupplied 2 BHK formats look fully priced. New-generation launches with credible developers, dual-aspect planning, and sub-₹13,000 entries still carry a defensible margin of safety — Vayu-class product, not every brochure on the strip.",
+      "Verdict: not undervalued anymore. Still selectively mispriced. That is a harder sentence to sell on a billboard, and a better one to own in a portfolio.",
+    ],
+    quote: "Not undervalued anymore. Still selectively mispriced.",
+  },
+  {
+    slug: "most-interesting-new-launches-2026",
+    category: "NEW LAUNCHES",
+    title: "Gurgaon's Most Interesting New Launches",
+    dek: "Beyond the billboard war: five launches from the current cycle that change their micro-market's conversation rather than merely joining it.",
+    date: "AUG 2026",
+    read: "7 MIN",
+    image: U("photo-1545324418-cc1a3fa10c00"),
+    body: [
+      "Gurgaon launches roughly sixty projects a year. Most are variations. A few reset expectations for what their price band can contain. These are the ones our research desk keeps returning to this season.",
+      "Noir 65 makes the shortest list by default: sixty-four residences, developer-delivered turnkey interiors, and a density figure (17 units per acre) we have never recorded south of the golf course. It is less a launch than a private club with a RERA number.",
+      "Vayu 89 matters for what it assumes — an expressway that exists. Its dual-aspect ratio of 68% would lead most GCX projects at double the price, and its ₹12,800 psf quietly re-bases the whole Dwarka curve.",
+      "Solis 95 is the contrarian position: sixteen acres, a school inside the gate, and pre-launch pricing 18% below its own corridor's new benchmark. Five-year money only, but the spread does the arguing.",
+      "Orya deserves mention for amenity honesty — an actual sports arena and leased food street rather than renderings of both. And Atlas Square, commercial, rounds out the list because New Gurgaon's 40,000 homes need somewhere to walk to. Watch its anchor leasing announcements; they will tell you more than any yield table.",
+    ],
+    quote: "Most launches join a conversation. Five this year changed it.",
+  },
+  {
+    slug: "reading-the-gurgaon-score",
+    category: "GUIDES",
+    title: "How to Read THE GURGAON SCORE",
+    dek: "Our single-number verdict hides eight deliberate judgements. Here is exactly how the score is assembled, weighted, and — importantly — how it should never be used.",
+    date: "JUN 2026",
+    read: "6 MIN",
+    image: U("photo-1454165804606-c3d57bc86b40"),
+    body: [
+      "THE GURGAON SCORE exists because property research dies in spreadsheets. One number, 0–100, lets you triage forty projects into a shortlist before lunch. But a number that useful demands a transparent recipe.",
+      "Eight factors feed the score. Location and Connectivity carry the heaviest structural weight because they cannot be fixed later. Developer reflects delivery history audited across completed projects, not marketing spend. Amenities, Density, Value, Investment and End Use round out the profile — each scored against the project's own price band, never against the city overall.",
+      "That last clause matters. An 84 for a ₹2 CR family tower and an 84 for a ₹12 CR trophy mean different things: each beat its respective cohort. Scores compare like with like or they compare nothing.",
+      "What the score is not: an investment guarantee, a price prediction, or a substitute for legal diligence. Title chains, RERA complaints history, and force-majeure exposure require documents, not dashboards. Our score tells you where to spend your document-reading hours.",
+      "Use it to build shortlists. Break it down to test your priorities. And when a project's profile contradicts what its sales team told you — believe the profile.",
+    ],
+    quote: "The score tells you where to spend your document-reading hours.",
+  },
+  {
+    slug: "state-of-gurgaon-rentals-2026",
+    category: "MARKET",
+    title: "The State of Gurgaon Rentals, 2026",
+    dek: "CXO demand is concentrating, expat budgets are back, and the middle market is squeezed from both ends. What tenants, landlords, and buyers should expect this fiscal.",
+    date: "MAY 2026",
+    read: "10 MIN",
+    image: U("photo-1522708323590-d24dbb6b0267"),
+    body: [
+      "Rental Gurgaon has split into two economies. At the top, a supply-starved trophy segment: furnished four-bedrooms on Golf Course Road and Central Gurgaon lease within weeks at ₹3.5–7 L monthly, driven by returning expatriate packages and CXO relocations that never went hybrid.",
+      "Below them, the vast mid-market of ₹35,000–90,000 rentals along Sohna Road, New Gurgaon and the Extension behaves differently: deep supply, tenant mobility, and yields that look healthy on paper while vacancy weeks quietly erode them.",
+      "For landlords, the lesson of 2025–26 is specification. Unfurnished units in the mid-market took 22% longer to lease than professionally furnished equivalents. The fit-out is no longer decoration; it is distribution strategy.",
+      "For buyer-investors, chase structure over sticker yields. A 3.4% gross on a corner-aspect unit near employment beats a 3.8% headline on an interior-facing stack competing with fifty identical listings.",
+      "Forecast: trophy rents rise another 8–10% this fiscal on negligible completions; mid-market rents stay flat-to-modest. The rental market, like the ownership market, is rewarding the unusual and punishing the average.",
+    ],
+    quote: "The fit-out is no longer decoration. It is distribution strategy.",
+  },
+];
+
+export const articleBySlug = (slug: string) => articles.find((a) => a.slug === slug);
